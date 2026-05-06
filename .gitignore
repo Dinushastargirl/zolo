@@ -1,0 +1,15 @@
+# Local environment / IDE ignores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Git ignore files
+.git/
+.gemini/
+.env
+
+# Dependencies (if any)
+node_modules/
+package-lock.json
